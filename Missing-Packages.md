@@ -1,7 +1,7 @@
-In order to add missing packages that are available in pip add a single cell at the beginning of your kernel with just this line:
+In order to install missing packages that are available in pip to your notebook, add a single cell at the beginning of your notebook with just this line:
 
 `!pip install my-package`
 
-For this to work you have to enable temporarily internet access for your kernel. It is important that you check the availability of the package in pip. Execute one time that cell and after it finishes disable internet access if not required. The rest of cells in your kernel will have access to the package from now on.
+For this to work, you have to make sure that internet access is enabled for your notebook. It is important that you check the availability of the package in pip. Execute the cell once and after it finishes you can disable internet access if it's not required for the rest of the notebook. The rest of cells in your notebook will have access to the package from now on.
 
-An example kernel that uses this approach you will find it [here](https://www.kaggle.com/alexvergaragil/playing-with-radioactive-databases)
+Here's an example notebook that uses this approach: https://www.kaggle.com/alexvergaragil/playing-with-radioactive-databases
